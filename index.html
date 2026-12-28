@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101211"><meta name="description" content="A little wonder, every day. Daily trivia and extraordinary facts for a curious mind."><title>Flying Fishes — Stay curious.</title><link rel="stylesheet" href="style.css"><script src="trivia-bank.js" defer></script><script src="app.js" defer></script><script src="ai-deep-dive.js" defer></script><script src="vector-lessons.js" defer></script><script src="learn.js" defer></script></head>
+<body>
+<div class="ambient" aria-hidden="true"><div class="ambient-blob ambient-one"></div><div class="ambient-blob ambient-two"></div><div class="ambient-blob ambient-three"></div></div>
+<header><a class="brand" href="#" aria-label="Flying Fishes home"><svg viewBox="0 0 48 32" fill="none" aria-hidden="true"><path d="M7 17C17 1 29 5 39 13C30 26 17 29 7 17Z" fill="currentColor"/><path d="M9 17L1 10V25L9 17ZM22 10L17 1L33 7" fill="currentColor"/><circle cx="32" cy="13" r="1.7" fill="#101211"/></svg> flying fishes<span class="little-heart" aria-hidden="true">♡</span></a><nav aria-label="Main navigation"><button class="nav active" data-view="today">Today</button><button class="nav" data-view="learn">Learn AI</button><button class="nav" data-view="collection">Your collection <span id="saved-count">0</span></button></nav><div class="streak" title="Consecutive days with a completed quiz">✦ <span id="streak">0</span> day streak</div></header>
+<main>
+<section id="today-view">
+<div class="eyebrow"><span class="live-dot"></span> YOUR DAILY DOSE OF DISCOVERY <span id="date"></span></div>
+<section class="hero"><div class="hero-copy"><p class="small-label" id="ritual-label">YOUR MORNING RITUAL</p><h1 id="daily-greeting">Good morning.<br>Trivia & <em>coffee?</em></h1><p class="intro"><span id="ritual-line">Pour a cup. Put your knowledge to the test.</span><br>Geography, history, medicine, biology & beyond.</p><button class="primary" id="start">Take today’s quiz <span>✦</span></button><div class="quiz-meta"><span>10 questions</span><i></i><span>About 5 minutes</span><i></i><span>Pub trivia · Hard</span></div></div><div class="hero-flow" aria-hidden="true"><div class="flow-halo"></div><div class="flow-light flow-light-one"></div><div class="flow-light flow-light-two"></div><svg class="flow-lines" viewBox="0 0 700 650" fill="none"><g stroke="currentColor"><path d="M720 -70C350 80 750 200 450 350S350 590 170 720"/><path d="M750 -50C380 100 780 220 480 370S380 610 200 740"/><path d="M780 -30C410 120 810 240 510 390S410 630 230 760"/><path d="M810 -10C440 140 840 260 540 410S440 650 260 780"/><path d="M840 10C470 160 870 280 570 430S470 670 290 800"/></g></svg></div><div class="hero-bottom"><span>Curiosity looks good on you.</span><span>FOLLOW YOUR CURIOSITY</span></div></section>
+<div class="section-heading"><div><h2>Well, that’s unexpected.</h2></div><button class="text-button" id="shuffle">↻ &nbsp; A little more wonder</button></div>
+<div class="facts" id="facts"></div>
+
+</section>
+<section id="collection-view" hidden><div class="eyebrow">THE THINGS THAT STAY WITH YOU</div><h1 class="collection-title">Your little<br><em>collection of wonder.</em></h1><p class="intro">Keep the facts you’ll want to tell someone later.</p><div class="facts" id="collection"></div><p id="empty" class="empty">Nothing saved just yet. Tap the bookmark on a fact to keep it here.</p></section>
+
+<section id="learn-view" hidden>
+<div class="eyebrow"><span class="live-dot"></span> A FIELD GUIDE TO ARTIFICIAL INTELLIGENCE</div>
+<section class="learn-intro"><div><p class="small-label">LESS MYSTERY. MORE UNDERSTANDING.</p><h1>Meet the mind<br><em>behind the machine.</em></h1><p class="intro">A small course for big questions. Understand AI, one<br class="desktop-break"> illustrated idea at a time. No technical background needed.</p><div class="course-meta"><span>15 illustrated lessons</span><span>About 65 minutes</span><span>Learn at your own pace</span></div></div><div id="course-cover" class="course-cover"></div></section>
+<div class="course-toolbar"><div><span class="small-label">YOUR LEARNING JOURNEY</span><p id="course-progress" aria-live="polite"></p></div><progress id="course-meter" value="0" max="15" aria-label="Lessons completed"></progress></div>
+<div class="course-layout"><aside class="lesson-sidebar"><nav id="lesson-nav" aria-label="AI course lessons"></nav></aside><article class="lesson-paper" id="lesson-content" aria-live="polite"></article></div>
+<p class="course-footnote">A guide to the ideas, not a live AI service. Examples run entirely in your browser. Progress stays on this device.</p>
+</section>
+</main>
+<dialog id="quiz"><div class="modal-top"><span class="small-label">THE DAILY PUB QUIZ</span><button id="close" aria-label="Close quiz">✕</button></div><div id="quiz-content"></div></dialog>
+</body></html>
