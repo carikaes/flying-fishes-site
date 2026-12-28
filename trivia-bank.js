@@ -147,6 +147,94 @@ addTrivia('Mythology', [
  ['Which Greek deity is associated with metalworking and the forge?',['Hephaestus','Hermes','Ares','Apollo'],0,'Hephaestus is the divine craftsman and god of the forge in Greek mythology.']
 ]);
 
+// Most of the daily round is approachable pub trivia, with six tougher questions.
+triviaBank.forEach(question=>question[6]='Challenge');
+addTrivia('Geography', [
+ ['Which country has Wellington as its capital?',['Australia','New Zealand','Fiji','South Africa'],1,'Wellington is New Zealand’s capital; Auckland is its largest city.'],
+ ['The ancient rock-cut city of Petra is in which country?',['Egypt','Türkiye','Jordan','Lebanon'],2,'Petra is in southern Jordan and was an important city of the Nabataeans.'],
+ ['Which mountain range runs along the western side of South America?',['Rockies','Alps','Atlas','Andes'],3,'The Andes extend along the western edge of South America.'],
+ ['What is the capital of Morocco?',['Rabat','Casablanca','Marrakesh','Fez'],0,'Rabat is Morocco’s capital. Casablanca is its largest city.'],
+ ['Which sea lies between mainland Greece and western Türkiye?',['Adriatic','Aegean','Caspian','Baltic'],1,'The Aegean Sea lies between Greece and Türkiye and contains many Greek islands.']
+]);
+addTrivia('History', [
+ ['In which year did the Berlin Wall open?',['1985','1987','1989','1991'],2,'The border crossings opened on 9 November 1989; German reunification followed in 1990.'],
+ ['Who was the first woman to receive a Nobel Prize?',['Rosalind Franklin','Ada Lovelace','Dorothy Hodgkin','Marie Curie'],3,'Marie Curie shared the 1903 Nobel Prize in Physics and later won Chemistry in 1911.'],
+ ['Machu Picchu was built by which civilisation?',['Inca','Maya','Aztec','Olmec'],0,'Machu Picchu was built during the Inca Empire in the fifteenth century.'],
+ ['Magna Carta was first issued in which year?',['1066','1215','1415','1649'],1,'King John first issued Magna Carta in 1215.'],
+ ['Which city is especially associated with the Medici family and the Italian Renaissance?',['Naples','Venice','Florence','Turin'],2,'The Medici were influential patrons of art and architecture in Florence.']
+]);
+addTrivia('Medicine', [
+ ['Which is the longest bone in the human body?',['Humerus','Tibia','Radius','Femur'],3,'The femur is the thigh bone and is the longest bone in the human body.'],
+ ['Which organ produces bile?',['Liver','Gallbladder','Pancreas','Spleen'],0,'The liver produces bile; the gallbladder stores and concentrates it.'],
+ ['An ECG records the electrical activity of which organ?',['Brain','Heart','Liver','Lungs'],1,'An electrocardiogram records electrical activity associated with the heartbeat.'],
+ ['Which metal is part of the haem groups in human haemoglobin?',['Copper','Zinc','Iron','Magnesium'],2,'Iron within haem enables haemoglobin to bind oxygen.'],
+ ['Which is the largest organ of the human body?',['Liver','Brain','Lung','Skin'],3,'Skin is the largest organ and forms the body’s external protective covering.']
+]);
+addTrivia('Biology', [
+ ['Whales belong to which class of animals?',['Mammals','Fish','Reptiles','Amphibians'],0,'Whales are mammals: they breathe air and feed their young with milk.'],
+ ['Which pigment gives most leaves their green colour?',['Melanin','Chlorophyll','Haemoglobin','Keratin'],1,'Chlorophyll absorbs light for photosynthesis and reflects much of the green light.'],
+ ['Which organelles generate much of a typical animal cell’s ATP through aerobic respiration?',['Lysosomes','Ribosomes','Mitochondria','Golgi bodies'],2,'Mitochondria produce ATP through aerobic cellular respiration.'],
+ ['The familiar structural model of DNA is called what?',['Triple braid','Single ring','Flat ladder','Double helix'],3,'DNA usually consists of two strands arranged in a double helix.'],
+ ['In flowering plants, pollination transfers pollen from an anther to which structure?',['Stigma','Root','Petal','Ovary wall'],0,'Pollination is the transfer of pollen to a stigma; fertilisation is a later, separate step.']
+]);
+addTrivia('Science & Space', [
+ ['Which is the outermost of the eight major planets in our Solar System?',['Uranus','Neptune','Saturn','Jupiter'],1,'Neptune is the outermost major planet. Pluto is classified as a dwarf planet.'],
+ ['Diamond and graphite are forms of which element?',['Silicon','Sulphur','Carbon','Calcium'],2,'Both are allotropes of carbon, with different arrangements of carbon atoms.'],
+ ['A neutral aqueous solution at 25°C has approximately which pH?',['1','5','9','7'],3,'At 25°C, neutral water has a pH of about 7.'],
+ ['Which planet is closest to the Sun?',['Mercury','Venus','Earth','Mars'],0,'Mercury has the closest orbit to the Sun, although Venus has a hotter surface.'],
+ ['Helium-filled balloons rise mainly because helium is what?',['Hotter than all air','Less dense than surrounding air','Magnetic','Heavier than oxygen'],1,'Buoyancy allows a helium balloon to rise when the displaced air weighs more than the balloon and its contents.']
+]);
+addTrivia('Arts & Literature', [
+ ['Who wrote Nineteen Eighty-Four?',['Aldous Huxley','Ray Bradbury','George Orwell','H. G. Wells'],2,'George Orwell published Nineteen Eighty-Four in 1949.'],
+ ['Which painter is especially known for his Water Lilies series?',['Edgar Degas','Paul Cézanne','Pierre-Auguste Renoir','Claude Monet'],3,'Monet repeatedly painted the water-lily pond at his garden in Giverny.'],
+ ['Who composed The Four Seasons violin concertos?',['Antonio Vivaldi','Johann Sebastian Bach','George Frideric Handel','Arcangelo Corelli'],0,'Vivaldi’s four concertos evoke spring, summer, autumn and winter.'],
+ ['The Uffizi Gallery is in which Italian city?',['Rome','Florence','Milan','Venice'],1,'The Uffizi is a major art museum in Florence.'],
+ ['Who designed the Sydney Opera House?',['Norman Foster','Frank Gehry','Jørn Utzon','Oscar Niemeyer'],2,'The Danish architect Jørn Utzon won the design competition for the Sydney Opera House.']
+]);
+addTrivia('Food & Drink', [
+ ['Tahini is made principally from which ingredient?',['Chickpeas','Almonds','Sunflower seeds','Sesame seeds'],3,'Tahini is a paste made from ground sesame seeds.'],
+ ['Which spirit is traditionally used in a mojito?',['Rum','Gin','Vodka','Tequila'],0,'A classic mojito combines rum with mint, lime, sugar and soda water.'],
+ ['Which fruit forms the base of guacamole?',['Mango','Avocado','Tomato','Lime'],1,'Avocado is the main ingredient in guacamole.'],
+ ['Arborio rice is particularly associated with which dish?',['Paella','Pilaf','Risotto','Rice noodles'],2,'Arborio is one of several rice varieties used for risotto.'],
+ ['Feta cheese is traditionally associated with which country?',['Italy','France','Spain','Greece'],3,'Traditional Greek feta is made from sheep’s milk or a mixture of sheep’s and goat’s milk.']
+]);
+addTrivia('Sport & Games', [
+ ['In golf, a birdie means completing a hole in how many strokes relative to par?',['One under','Two under','One over','Two over'],0,'A birdie is one stroke under par; an eagle is two under.'],
+ ['In tennis, a score of 40–40 is called what?',['Advantage','Deuce','Love','Break point'],1,'At deuce, a player normally needs two consecutive points to win the game.'],
+ ['How many players does an association-football team normally start with on the pitch?',['9','10','11','12'],2,'A football team starts with 11 players, including the goalkeeper.'],
+ ['In rugby union, a try is worth how many points?',['3','4','6','5'],3,'A rugby-union try is worth five points, with two more available from the conversion.'],
+ ['In which sport is a shuttlecock used?',['Badminton','Squash','Lacrosse','Table tennis'],0,'Badminton is played with a shuttlecock rather than a ball.']
+]);
+addTrivia('Technology', [
+ ['Which type of computer memory is normally volatile, losing its contents when power is removed?',['SSD storage','RAM','Blu-ray disc','ROM'],1,'Conventional RAM needs power to retain its stored data.'],
+ ['HTML is primarily used to describe what?',['Network encryption','Database transactions','The structure of a web page','Processor instructions'],2,'HTML provides the structure and meaning of web content; CSS controls much of its presentation.'],
+ ['A spreadsheet cell is identified by the intersection of what?',['Two charts','Two worksheets','A formula and a file','A row and a column'],3,'A cell is at a row-and-column intersection, such as column B and row 4.'],
+ ['Which file format is commonly used for lossless raster images with transparency?',['PNG','MP3','CSV','TXT'],0,'PNG supports lossless compression and an alpha channel for transparency.'],
+ ['What does a web browser normally use CSS for?',['Storing passwords','Styling a page','Routing internet packets','Compressing audio'],1,'CSS specifies presentation such as colours, spacing, typography and layout.']
+]);
+addTrivia('Economics', [
+ ['A sustained rise in the general price level is called what?',['Deflation','Recession','Inflation','Depreciation'],2,'Inflation refers to an increase in the general price level over time.'],
+ ['What does GDP stand for?',['General Debt Position','Gross Disposable Profit','Global Development Price','Gross Domestic Product'],3,'GDP measures the value of final goods and services produced within an economy over a period.'],
+ ['Which is the currency of Japan?',['Yen','Won','Yuan','Baht'],0,'Japan’s currency is the yen; South Korea uses the won, China the yuan and Thailand the baht.'],
+ ['A market dominated by a single seller is called what?',['Monopsony','Monopoly','Perfect competition','Barter'],1,'A monopoly is a single-seller market structure.'],
+ ['Under the usual law of demand, a higher price tends to lead to what, other things equal?',['A larger quantity demanded','No change under any circumstances','A smaller quantity demanded','An automatic increase in supply costs'],2,'A standard downward-sloping demand curve relates a higher price to a lower quantity demanded, holding other factors constant.']
+]);
+addTrivia('Language', [
+ ['A traditional sonnet has how many lines?',['10','12','16','14'],3,'A traditional sonnet has 14 lines, with several established rhyme and metre patterns.'],
+ ['The study of the origins and development of words is called what?',['Etymology','Entomology','Ethology','Ecology'],0,'Etymology studies word histories; entomology studies insects.'],
+ ['Words with the same or a very similar meaning are called what?',['Homophones','Synonyms','Antonyms','Acronyms'],1,'Synonyms have similar meanings; antonyms have contrasting meanings.'],
+ ['Which punctuation mark commonly introduces a list or an explanation?',['Apostrophe','Hyphen','Colon','Quotation mark'],2,'A colon often introduces an explanation, elaboration or list.'],
+ ['Which word is an example of onomatopoeia?',['Blue','Justice','Quickly','Buzz'],3,'Onomatopoeic words imitate or evoke sounds, as buzz does.']
+]);
+addTrivia('Mythology', [
+ ['In Greek mythology, who is the ruler of the Olympian gods?',['Zeus','Poseidon','Hades','Hermes'],0,'Zeus rules the Olympian gods and is associated with the sky and thunder.'],
+ ['Thor’s hammer is traditionally called what?',['Gungnir','Mjölnir','Excalibur','Gram'],1,'Mjölnir is Thor’s hammer; Gungnir is Odin’s spear.'],
+ ['Which mythical creature is reborn after burning?',['Griffin','Basilisk','Phoenix','Minotaur'],2,'The phoenix is associated with death by fire and renewal.'],
+ ['In Greek mythology, who flew too close to the Sun?',['Orpheus','Perseus','Theseus','Icarus'],3,'Icarus ignored the warning about his wax-bound wings and fell into the sea.'],
+ ['Which Egyptian deity is commonly depicted with a jackal-like head?',['Anubis','Horus','Thoth','Bastet'],0,'Anubis is associated with funerary practices and is often shown with a jackal-like head.']
+]);
+triviaBank.forEach(question=>{if(!question[6])question[6]='Pub classic'});
+
 function seededTriviaRandom(seed) {
   return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t ^= t + Math.imul(t ^ t >>> 7, 61 | t); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 }
@@ -158,11 +246,13 @@ function triviaShuffle(items, random) {
 function buildDailyTrivia(dayNumber) {
   const categories=[...new Set(triviaBank.map(q=>q[4]))];
   const random=seededTriviaRandom(dayNumber);
-  const pools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category),random));
-  const selected=pools.map(pool=>pool.shift());
-  for(let i=0;selected.length<20;i++) selected.push(pools[(dayNumber+i)%categories.length].shift());
+  const classicPools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category&&q[6]==='Pub classic'),random));
+  const challengePools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category&&q[6]==='Challenge'),random));
+  const selected=classicPools.map(pool=>pool.shift());
+  for(let i=0;selected.length<14;i++)selected.push(classicPools[(dayNumber+i)%categories.length].shift());
+  for(let i=0;i<6;i++)selected.push(challengePools[(dayNumber+i)%categories.length].shift());
   return triviaShuffle(selected,random).map(q=>{
     const choices=triviaShuffle(q[1].map((text,i)=>({text,correct:i===q[2]})),random);
-    return [q[0],choices.map(c=>c.text),choices.findIndex(c=>c.correct),q[3],q[4],q[5]];
+    return [q[0],choices.map(c=>c.text),choices.findIndex(c=>c.correct),q[3],q[4],q[5],q[6]];
   });
 }
