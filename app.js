@@ -14,7 +14,7 @@ function greetingForHour(hour) {
   if (hour >= 5 && hour < 12) return { label: 'YOUR MORNING RITUAL', greeting: 'Good morning.', ritual: 'Trivia &', accent: 'coffee?', line: 'Pour a cup. Put your knowledge to the test.' };
   if (hour >= 12 && hour < 17) return { label: 'A LITTLE AFTERNOON RESET', greeting: 'Good afternoon.', ritual: 'Time for', accent: 'trivia?', line: 'Take a little break. Give your curiosity a moment.' };
   if (hour >= 17 && hour < 22) return { label: 'YOUR EVENING WIND-DOWN', greeting: 'Good evening.', ritual: 'One more', accent: 'round?', line: 'Settle in. A proper pub-quiz challenge awaits.' };
-  return { label: 'FOR THE NIGHT OWLS', greeting: 'Still up?', ritual: 'A little late-night', accent: 'trivia.', line: 'A quiet moment. Ten questions to keep you company.' };
+  return { label: 'FOR THE NIGHT OWLS', greeting: 'Still up?', ritual: 'A little late-night', accent: 'trivia.', line: 'A quiet moment. Twenty questions to keep you company.' };
 }
 function updateGreeting() {
   const moment = greetingForHour(new Date().getHours());

@@ -94,8 +94,57 @@ addTrivia('Sport & Games', [
  ['Who won all four men’s singles Grand Slam tennis tournaments in 1969?',['Ken Rosewall','Roy Emerson','John Newcombe','Rod Laver'],3,'Rod Laver completed the calendar-year Grand Slam in 1969, after also achieving it in 1962.'],
  ['A standard feathered badminton shuttle has how many feathers?',['16','12','18','20'],0,'A feathered shuttle is made with 16 feathers fixed into its base.'],
  ['Which event is NOT part of the men’s decathlon?',['110 metres hurdles','Hammer throw','Pole vault','Discus throw'],1,'The decathlon includes discus, shot put and javelin; hammer throw is not one of its ten events.'],
- ['In chess notation, which letter represents the knight in English?',['K','R','N','B'],2,'N denotes the knight; K is reserved for the king.'],
+ ['In normal-play Nim, a position with a zero nim-sum is generally what?',['A first-player win','A draw','Losing for the player to move with perfect play','Illegal'],2,'A zero bitwise XOR of the heap sizes is a losing position for the player to move under normal-play rules, assuming perfect play.'],
  ['In Olympic archery, the standard individual outdoor recurve target is shot from what distance?',['50 metres','60 metres','90 metres','70 metres'],3,'The standard Olympic outdoor recurve distance is 70 metres.']
+]);
+
+addTrivia('Technology', [
+ ['Amdahl’s law gives what maximum speed-up if 25% of a task must remain serial?',['2×','4×','8×','25×'],1,'Even infinitely fast parallel work leaves the serial quarter: maximum speed-up is 1 / 0.25 = 4.'],
+ ['Which SQL clause filters groups after aggregation?',['WHERE','ORDER BY','HAVING','LIMIT'],2,'HAVING filters grouped results, while WHERE filters rows before grouping.'],
+ ['In database ACID properties, what does the I stand for?',['Integrity','Indexing','Inheritance','Isolation'],3,'Isolation concerns how concurrent transactions are separated from one another.'],
+ ['A stack follows which retrieval order?',['Last in, first out','First in, first out','Smallest value first','Random access only'],0,'A stack removes the most recently added item first: LIFO.'],
+ ['What does HTTP status 304 indicate in response to a conditional request?',['Permanent redirect','Not modified','Resource deleted','Authentication required'],1,'304 indicates that a cached representation can be reused under the request’s validation conditions.'],
+ ['What is the maximum number of bytes used for one Unicode scalar value in UTF-8?',['2','3','4','8'],2,'UTF-8 encodes a Unicode scalar value using one to four bytes. A displayed character may contain multiple scalar values.'],
+ ['Binary search over a sorted array has which worst-case comparison complexity?',['O(n)','O(n log n)','O(n²)','O(log n)'],3,'Each comparison approximately halves the remaining search space, giving logarithmic comparison complexity.'],
+ ['Which tree family is commonly used to organise database indexes on disk?',['B-tree','Parse tree','Suffix trie only','Decision stump'],0,'B-trees and variants keep many keys per node, reducing the number of disk-page accesses needed for lookup.'],
+ ['In static single-assignment form, which construct combines values from different control-flow paths?',['Lambda literal','Phi function','Semaphore','Virtual table'],1,'An SSA phi function selects the appropriate definition depending on the incoming control-flow edge.'],
+ ['Under IEEE 754 equality comparison, how does NaN compare with itself?',['Always equal','Always greater','Not equal','Equal only if positive'],2,'NaN is unordered; ordinary equality comparison with NaN is false, including comparison with itself.']
+]);
+addTrivia('Economics', [
+ ['For a Giffen good, which effect outweighs the substitution effect?',['Network effect','Multiplier effect','Wealth signalling effect','Income effect'],3,'A sufficiently strong income effect for an inferior good can outweigh substitution and produce upward-sloping demand.'],
+ ['Comparative advantage is determined by which quantity?',['Opportunity cost','Total population','Absolute output alone','Nominal exchange rate alone'],0,'Comparative advantage concerns the opportunity cost of producing one good rather than another.'],
+ ['The GDP deflator is calculated as which ratio, multiplied by 100?',['Real GDP / nominal GDP','Nominal GDP / real GDP','Exports / imports','Consumption / investment'],1,'The GDP deflator compares nominal GDP with real GDP for the same period.'],
+ ['The monetary-policy trilemma says a country cannot fully combine monetary independence and free capital movement with what?',['A balanced budget','Progressive taxation','A fixed exchange rate','A trade surplus'],2,'The classic trilemma permits at most two of a fixed exchange rate, free capital movement and independent monetary policy.'],
+ ['On a standard Lorenz-curve plot, perfect income equality follows which line?',['A horizontal line','A vertical line','A downward diagonal','The 45-degree diagonal'],3,'Perfect equality gives the same cumulative share of income as population, producing the 45-degree diagonal.'],
+ ['For an existing fixed-rate bond, a rise in required market yield generally causes its price to do what?',['Fall','Rise','Remain exactly unchanged','Become negative automatically'],0,'Discounting the same promised cash flows at a higher required yield reduces their present value.'],
+ ['A market with one buyer facing many sellers is called what?',['Monopoly','Monopsony','Oligopoly','Monopolistic competition'],1,'Monopsony is a single-buyer market structure; monopoly refers to a single seller.'],
+ ['Which concept describes an additional cost imposed on third parties outside a market transaction?',['Sunk cost','Consumer surplus','Negative externality','Economy of scale'],2,'A negative externality is an uncompensated cost borne by others, such as pollution affecting nearby residents.'],
+ ['In game theory, a Nash equilibrium is a set of strategies in which what is true?',['Every player has the same payoff','Cooperation is guaranteed','Total welfare is maximised','No player benefits by changing strategy alone'],3,'At a Nash equilibrium, each strategy is a best response to the others; it need not maximise collective welfare.'],
+ ['The extra output from adding one unit of an input, holding other inputs fixed, is its what?',['Marginal product','Average cost','Total factor productivity','Price elasticity'],0,'Marginal product measures the change in output from an incremental change in one input.']
+]);
+addTrivia('Language', [
+ ['The vowel changes in sing–sang–sung are an example of what?',['Metathesis','Ablaut','Apocope','Epenthesis'],1,'Ablaut is a systematic alternation of vowel quality within related grammatical forms.'],
+ ['The relationship between go and its past tense went illustrates what?',['Assimilation','Reduplication','Suppletion','Palatalisation'],2,'Suppletion uses a form from a historically different root to fill part of a grammatical paradigm.'],
+ ['A hapax legomenon is a word that occurs how often in a specified corpus?',['Never','Exactly twice','At least a hundred times','Once'],3,'A hapax legomenon occurs once in the text or corpus being considered.'],
+ ['Which language is generally classified as a language isolate?',['Basque','Welsh','Finnish','Albanian'],0,'Basque has no demonstrated genealogical relationship with another living language.'],
+ ['In an ergative–absolutive system, the subject of an intransitive verb patterns with what?',['The agent of a transitive verb','The object of a transitive verb','Only possessors','Only indirect objects'],1,'The intransitive subject and transitive object share absolutive alignment; the transitive agent is ergative.'],
+ ['Which IPA symbol represents a glottal stop?',['ŋ','θ','ʔ','ʃ'],2,'The symbol ʔ represents a glottal stop, produced by closing and releasing the vocal folds.'],
+ ['The initial sound in the English word this is usually described as what?',['Voiceless dental fricative','Voiced alveolar stop','Voiceless alveolar fricative','Voiced dental fricative'],3,'The initial consonant is usually /ð/, a voiced dental fricative.'],
+ ['A grammatical dual number refers specifically to how many?',['Two','Three','Any small group','An unspecified plural'],0,'Dual number distinguishes exactly two from singular and plural.'],
+ ['Calling the monarchy the Crown is an example of which figure of speech?',['Anaphora','Metonymy','Oxymoron','Litotes'],1,'Metonymy substitutes something associated with an entity, such as the Crown for the monarchy.'],
+ ['A language that builds words with relatively separable affixes, each often expressing one function, is described as what?',['Isolating','Fusional','Agglutinative','Tonal'],2,'Agglutinative morphology combines sequences of relatively distinct morphemes, as in many forms of Turkish.']
+]);
+addTrivia('Mythology', [
+ ['In Greek mythology, who is the mother of the nine Muses?',['Hera','Demeter','Leto','Mnemosyne'],3,'Mnemosyne, associated with memory, is the mother of the nine Muses by Zeus.'],
+ ['The world tree Yggdrasil is traditionally described as which type of tree?',['Ash','Oak','Yew','Cedar'],0,'In traditional Norse accounts, Yggdrasil is the immense ash tree linking the worlds.'],
+ ['Which Egyptian deity is especially associated with writing and scribes?',['Sobek','Thoth','Anubis','Set'],1,'Thoth is associated with writing, knowledge and scribal activity.'],
+ ['Enkidu is the companion of which Mesopotamian hero?',['Atrahasis','Etana','Gilgamesh','Adapa'],2,'Enkidu becomes Gilgamesh’s companion in the Epic of Gilgamesh.'],
+ ['Which Roman god is associated with doorways, beginnings and transitions?',['Vulcan','Mercury','Saturn','Janus'],3,'Janus is associated with beginnings and passageways and is commonly depicted with two faces.'],
+ ['Garuda is the traditional mount of which Hindu deity?',['Vishnu','Shiva','Ganesha','Brahma'],0,'Garuda, a great bird-like being, is the vahana or mount of Vishnu.'],
+ ['In Japanese mythology, Amaterasu is associated primarily with what?',['The moon','The sun','The sea','Thunder'],1,'Amaterasu is the sun deity in Japanese mythology.'],
+ ['The name Quetzalcoatl is commonly translated as what?',['Smoking mirror','Hummingbird of the south','Feathered serpent','Lord of the rain'],2,'Quetzalcoatl is the feathered-serpent deity known in Mesoamerican traditions.'],
+ ['Which river of the Greek underworld is associated with forgetfulness?',['Styx','Acheron','Phlegethon','Lethe'],3,'Lethe is associated with forgetting; drinking from its waters is said to cause loss of memory.'],
+ ['Which Greek deity is associated with metalworking and the forge?',['Hephaestus','Hermes','Ares','Apollo'],0,'Hephaestus is the divine craftsman and god of the forge in Greek mythology.']
 ]);
 
 function seededTriviaRandom(seed) {
@@ -111,7 +160,7 @@ function buildDailyTrivia(dayNumber) {
   const random=seededTriviaRandom(dayNumber);
   const pools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category),random));
   const selected=pools.map(pool=>pool.shift());
-  for(let i=0;i<2;i++) selected.push(pools[(dayNumber+i)%categories.length].shift());
+  for(let i=0;selected.length<20;i++) selected.push(pools[(dayNumber+i)%categories.length].shift());
   return triviaShuffle(selected,random).map(q=>{
     const choices=triviaShuffle(q[1].map((text,i)=>({text,correct:i===q[2]})),random);
     return [q[0],choices.map(c=>c.text),choices.findIndex(c=>c.correct),q[3],q[4],q[5]];
