@@ -18,7 +18,7 @@ addTrivia('History', [
  ['Which two crowns signed the Treaty of Tordesillas in 1494?',['France and England','Spain and France','Portugal and England','Spain and Portugal'],3,'The treaty set a new line dividing the overseas claims of Spain and Portugal.','https://www.unesco.org/en/memory-world/treaty-tordesillas'],
  ['Which Ottoman sultan captured Constantinople in 1453?',['Mehmed II','Suleiman I','Selim I','Bayezid II'],0,'Mehmed II conquered Constantinople in 1453, ending the Byzantine Empire.'],
  ['At the Battle of Manzikert in 1071, the Byzantines were defeated by which power?',['Mamluk Sultanate','Seljuk Empire','Mongol Empire','Safavid Empire'],1,'Seljuk forces under Alp Arslan defeated the army of Emperor Romanos IV Diogenes.'],
- ['Which writing system does NOT appear on the Rosetta Stone?',['Demotic','Egyptian hieroglyphs','Latin','Ancient Greek'],2,'The same decree appears in hieroglyphic, Demotic and Greek inscriptions. Latin is absent.'],
+ ['Which three writing systems appear on the Rosetta Stone?',['Latin, Greek and Demotic','Cuneiform, Greek and hieroglyphs','Egyptian hieroglyphs, Demotic and Ancient Greek','Latin, Cuneiform and Demotic'],2,'The same decree appears in Egyptian hieroglyphic, Demotic and Ancient Greek inscriptions.'],
  ['Haiti declared independence from France in which year?',['1776','1789','1821','1804'],3,'Haitian independence was proclaimed on 1 January 1804 following the Haitian Revolution.'],
  ['The Tokugawa shogunate established its political centre in which city?',['Edo','Kyoto','Nara','Osaka'],0,'The Tokugawa governed from Edo, the city later renamed Tokyo. Kyoto remained the imperial seat.'],
  ['Fatehpur Sikri was built as an imperial capital under which Mughal ruler?',['Babur','Akbar','Aurangzeb','Shah Jahan'],1,'Akbar developed Fatehpur Sikri as his capital in the sixteenth century.'],
@@ -93,7 +93,7 @@ addTrivia('Sport & Games', [
  ['In regulation baseball, how far is the pitching rubber from the back point of home plate?',['60 feet','62 feet','60 feet 6 inches','66 feet'],2,'The official pitching distance is 60 feet 6 inches.'],
  ['Who won all four men’s singles Grand Slam tennis tournaments in 1969?',['Ken Rosewall','Roy Emerson','John Newcombe','Rod Laver'],3,'Rod Laver completed the calendar-year Grand Slam in 1969, after also achieving it in 1962.'],
  ['A standard feathered badminton shuttle has how many feathers?',['16','12','18','20'],0,'A feathered shuttle is made with 16 feathers fixed into its base.'],
- ['Which event is NOT part of the men’s decathlon?',['110 metres hurdles','Hammer throw','Pole vault','Discus throw'],1,'The decathlon includes discus, shot put and javelin; hammer throw is not one of its ten events.'],
+ ['Which athletics throwing event uses a metal ball attached to a wire and handle?',['Shot put','Hammer throw','Discus throw','Javelin throw'],1,'The hammer consists of a metal ball connected to a handle by a steel wire.'],
  ['In normal-play Nim, a position with a zero nim-sum is generally what?',['A first-player win','A draw','Losing for the player to move with perfect play','Illegal'],2,'A zero bitwise XOR of the heap sizes is a losing position for the player to move under normal-play rules, assuming perfect play.'],
  ['In Olympic archery, the standard individual outdoor recurve target is shot from what distance?',['50 metres','60 metres','90 metres','70 metres'],3,'The standard Olympic outdoor recurve distance is 70 metres.']
 ]);
@@ -147,7 +147,7 @@ addTrivia('Mythology', [
  ['Which Greek deity is associated with metalworking and the forge?',['Hephaestus','Hermes','Ares','Apollo'],0,'Hephaestus is the divine craftsman and god of the forge in Greek mythology.']
 ]);
 
-// Most of the daily round is approachable pub trivia, with six tougher questions.
+// Most of the daily round is approachable pub trivia, with three slightly tougher questions.
 triviaBank.forEach(question=>question[6]='Challenge');
 addTrivia('Geography', [
  ['Which country has Wellington as its capital?',['Australia','New Zealand','Fiji','South Africa'],1,'Wellington is New Zealand’s capital; Auckland is its largest city.'],
@@ -224,7 +224,7 @@ addTrivia('Language', [
  ['The study of the origins and development of words is called what?',['Etymology','Entomology','Ethology','Ecology'],0,'Etymology studies word histories; entomology studies insects.'],
  ['Words with the same or a very similar meaning are called what?',['Homophones','Synonyms','Antonyms','Acronyms'],1,'Synonyms have similar meanings; antonyms have contrasting meanings.'],
  ['Which punctuation mark commonly introduces a list or an explanation?',['Apostrophe','Hyphen','Colon','Quotation mark'],2,'A colon often introduces an explanation, elaboration or list.'],
- ['Which word is an example of onomatopoeia?',['Blue','Justice','Quickly','Buzz'],3,'Onomatopoeic words imitate or evoke sounds, as buzz does.']
+ ['What is the term for words such as buzz and hiss that imitate sounds?',['Alliteration','Metaphor','Assonance','Onomatopoeia'],3,'Onomatopoeic words imitate or evoke sounds, as buzz and hiss do.']
 ]);
 addTrivia('Mythology', [
  ['In Greek mythology, who is the ruler of the Olympian gods?',['Zeus','Poseidon','Hades','Hermes'],0,'Zeus rules the Olympian gods and is associated with the sky and thunder.'],
@@ -249,8 +249,8 @@ function buildDailyTrivia(dayNumber) {
   const classicPools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category&&q[6]==='Pub classic'),random));
   const challengePools=categories.map(category=>triviaShuffle(triviaBank.filter(q=>q[4]===category&&q[6]==='Challenge'),random));
   const selected=classicPools.map(pool=>pool.shift());
-  for(let i=0;selected.length<14;i++)selected.push(classicPools[(dayNumber+i)%categories.length].shift());
-  for(let i=0;i<6;i++)selected.push(challengePools[(dayNumber+i)%categories.length].shift());
+  for(let i=0;selected.length<17;i++)selected.push(classicPools[(dayNumber+i)%categories.length].shift());
+  for(let i=0;i<3;i++)selected.push(challengePools[(dayNumber+i)%categories.length].shift());
   return triviaShuffle(selected,random).map(q=>{
     const choices=triviaShuffle(q[1].map((text,i)=>({text,correct:i===q[2]})),random);
     return [q[0],choices.map(c=>c.text),choices.findIndex(c=>c.correct),q[3],q[4],q[5],q[6]];
